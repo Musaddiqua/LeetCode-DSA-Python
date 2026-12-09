@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/1021-remove-outermost-parentheses) |
 | [1927-sum-game](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/1927-sum-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/2409-count-days-spent-together) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1872-stone-game-viii](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/1872-stone-game-viii) |
 | [1929-concatenation-of-array](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/1929-concatenation-of-array) |
 | [2256-minimum-average-difference](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/2301-match-substring-after-replacement) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -223,4 +225,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Hash Table
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/2301-match-substring-after-replacement) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->

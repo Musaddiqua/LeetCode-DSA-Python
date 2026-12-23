@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1927-sum-game](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/1927-sum-game) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2262-total-appeal-of-a-string](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/2409-count-days-spent-together) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1872-stone-game-viii](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/1872-stone-game-viii) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2262-total-appeal-of-a-string](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/2262-total-appeal-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3693-climbing-stairs-ii](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/3693-climbing-stairs-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -235,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [2262-total-appeal-of-a-string](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/2301-match-substring-after-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Musaddiqua/LeetCode-DSA-Python/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
